@@ -1,0 +1,15 @@
+# Backups do aparelho (nunca commitar)
+backup/
+backup-*/
+*.img
+SHA256SUMS.txt
+
+# APKs compilados/baixados
+*.apk
+*.aab
+
+# Firmware oficial
+*.bin
+
+# Sistema
+.DS_Store
